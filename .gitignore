@@ -1,0 +1,16 @@
+# Virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Local data & generated outputs
+models/*.joblib
+data/raw/*.csv
+data/raw/*.xlsx
+outputs/*.png
